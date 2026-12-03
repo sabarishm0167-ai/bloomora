@@ -1,0 +1,138 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#071b15">
+  <title>BLOOMORA — Nature, Reimagined</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+  <div class="loader" id="loader">
+    <span>BLOOMORA</span>
+    <div class="loader-line"></div>
+  </div>
+
+  <header class="navbar">
+    <a href="#home" class="logo">BLOOMORA<span>.</span></a>
+
+    <nav class="nav-links">
+      <a href="#home">Home</a>
+      <a href="#about">Our Story</a>
+      <a href="#collections">Collections</a>
+      <a href="#contact">Contact</a>
+    </nav>
+
+    <a href="#contact" class="nav-button">Let's Talk <span>↗</span></a>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div id="canvas-container"></div>
+      <div class="hero-overlay"></div>
+
+      <div class="hero-content">
+        <p class="eyebrow"><span></span> THE ART OF FLORAL DESIGN</p>
+
+        <h1>Nature,<br><em>reimagined.</em></h1>
+
+        <p class="hero-description">
+          We transform nature's most beautiful moments into
+          extraordinary floral experiences.
+        </p>
+
+        <div class="hero-actions">
+          <a href="#collections" class="primary-button">Explore Collection <span>↗</span></a>
+          <a href="#about" class="secondary-link">Discover our story</a>
+        </div>
+      </div>
+
+      <div class="hero-index">01 / 04</div>
+      <div class="hero-side-text">CRAFTED WITH NATURE · MADE WITH LOVE</div>
+      <div class="scroll-indicator"><span></span> SCROLL TO EXPLORE</div>
+    </section>
+
+    <section class="about section" id="about">
+      <div class="about-visual reveal">
+        <div class="about-flower">✿</div>
+        <div class="about-tag">A LITTLE MORE BEAUTY<br>IN EVERY MOMENT</div>
+      </div>
+
+      <div class="about-copy reveal">
+        <p class="section-label">01 — OUR PHILOSOPHY</p>
+        <h2>Beauty that<br>blooms <em>naturally.</em></h2>
+        <p>
+          At Bloomora, every flower tells a story. We bring together
+          thoughtful design, natural elegance and artistic expression
+          to create floral experiences worth remembering.
+        </p>
+
+        <div class="stats">
+          <div class="stat"><strong>100%</strong><span>Fresh flowers</span></div>
+          <div class="stat"><strong>500+</strong><span>Happy moments</span></div>
+          <div class="stat"><strong>∞</strong><span>Creative ideas</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="collections section" id="collections">
+      <div class="collections-intro reveal">
+        <p class="section-label">02 — OUR COLLECTIONS</p>
+        <h2>Designed to <em>make you feel.</em></h2>
+        <p>Thoughtfully arranged. Beautifully remembered.</p>
+      </div>
+
+      <div class="collection-grid">
+        <article class="collection-card reveal">
+          <div class="collection-image image-one"><span>01</span></div>
+          <div class="collection-info">
+            <div><h3>Everyday Blooms</h3><p>Little moments, beautifully made.</p></div>
+            <span class="card-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="collection-card reveal">
+          <div class="collection-image image-two"><span>02</span></div>
+          <div class="collection-info">
+            <div><h3>Wedding Stories</h3><p>For the moments that last forever.</p></div>
+            <span class="card-arrow">↗</span>
+          </div>
+        </article>
+
+        <article class="collection-card reveal">
+          <div class="collection-image image-three"><span>03</span></div>
+          <div class="collection-info">
+            <div><h3>Luxury Arrangements</h3><p>Nature with a touch of luxury.</p></div>
+            <span class="card-arrow">↗</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="contact section" id="contact">
+      <p class="section-label reveal">03 — LET'S CREATE SOMETHING BEAUTIFUL</p>
+      <h2 class="reveal">Let's make<br><em>something bloom.</em></h2>
+      <a href="mailto:hello@bloomora.com" class="primary-button reveal">
+        Start a conversation <span>↗</span>
+      </a>
+    </section>
+  </main>
+
+  <footer>
+    <a href="#home" class="logo">BLOOMORA<span>.</span></a>
+    <p>© 2026 BLOOMORA. Crafted with nature.</p>
+    <a href="#home">Back to top ↑</a>
+  </footer>
+
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/gsap.min.js"></script>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.14.2/ScrollTrigger.min.js"></script>
+  <script type="module" src="script.js"></script>
+</body>
+</html>
